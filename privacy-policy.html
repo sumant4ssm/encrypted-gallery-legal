@@ -15,17 +15,18 @@
     <header class="page-header">
       <p class="eyebrow">Encrypted Gallery</p>
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: June 20, 2026</p>
+      <p class="meta">Last updated: November 1, 2026</p>
     </header>
 
     <section>
       <h2>Overview</h2>
       <p>
-        Encrypted Gallery is an Android app that helps you store selected photos,
-        videos, and files in a private encrypted vault. The app includes PIN or
-        password unlock, optional Android biometric unlock, fake vault and stealth
-        tools, optional intruder selfie alerts, ads, and rewarded-ad unlocks.
-        This policy explains how the app handles data and Android permissions.
+        Encrypted Gallery is an Android app that helps you keep selected photos,
+        videos, audio recordings, notes, and files in a private encrypted vault. The
+        app includes PIN, password, or pattern unlock, optional Android biometric
+        unlock, a recovery code, encrypted backups, a fake vault, disguise icons,
+        optional intruder selfie alerts, Pro purchases, and ads. This policy explains
+        how the app handles data and Android permissions.
       </p>
     </section>
 
@@ -33,14 +34,27 @@
       <h2>Information stored on your device</h2>
       <p>
         Encrypted Gallery stores vault content and app state locally on your device.
-        This may include imported photos, videos, files, vault metadata, encrypted
-        file records, app preferences, ad reward state, temporary premium unlock
-        state, decoy vault settings, intruder alert records, and lock configuration.
+        This may include imported photos, videos, audio recordings, files, notes, vault
+        metadata, encrypted file records, app preferences, purchase status, decoy vault
+        settings, intruder alert records, lock configuration, and a short local log of
+        app events used for problem reports.
       </p>
       <p>
         Vault files are encrypted before they are written to app-private storage.
-        Encrypted Gallery does not operate its own server for your vault files,
-        PIN, password, biometric information, or intruder alert photos.
+        Encrypted Gallery does not operate its own server for your vault files, notes,
+        PIN, password, pattern, recovery code, biometric information, or intruder
+        alert photos.
+      </p>
+      <p>
+        Your recovery code is created and shown on your device. It lets you back into
+        your vault if you forget how you unlock it. We never receive it, so we can't
+        recover it for you.
+      </p>
+      <p>
+        Backups are encrypted files saved to a location you choose, on your device or
+        in a cloud storage service you use, such as Google Drive. The app does not send
+        them to us. If you save a backup to a cloud service, that service's own terms
+        and privacy practices apply.
       </p>
     </section>
 
@@ -53,9 +67,12 @@
       <ul>
         <li>Photo and video access to import, hide, restore, and manage media selected by you.</li>
         <li>Storage access on supported Android versions to import and restore files selected by you.</li>
-        <li>Camera access for optional intruder selfie alerts when you enable the feature.</li>
+        <li>All files access, if you turn it on, so the app can remove the unencrypted originals of items you move into the vault without asking for confirmation each time. Your files stay on your device and are not uploaded by the app. You can turn it off at any time in Android settings, and the vault keeps working without it.</li>
+        <li>Camera access to capture directly into the vault, and for optional intruder selfie alerts when you enable the feature.</li>
+        <li>Microphone access to record audio into the vault when you choose to record.</li>
+        <li>Notifications and background activity so a backup or restore you started can finish if you leave the app, and show its progress.</li>
         <li>Biometric authentication through Android system services when you choose biometric unlock.</li>
-        <li>Network access and network state access to load ads and consent or privacy-choice forms.</li>
+        <li>Network access and network state access to load ads and consent or privacy-choice forms, verify purchases, and check whether an app update is required.</li>
       </ul>
       <p>
         Android biometric authentication is handled by the Android system. Encrypted
@@ -67,39 +84,54 @@
       <h2>Ads, consent, and third-party services</h2>
       <p>
         Encrypted Gallery includes Google Mobile Ads and Google's User Messaging
-        Platform. These services may process data such as device identifiers, ad
-        request data, diagnostics, approximate location derived from network
-        information, and ad interactions according to Google's own terms and
-        privacy practices.
+        Platform. These services may collect and share device and advertising
+        identifiers, app interactions such as app launches and ad taps, diagnostics,
+        and approximate location derived from your IP address, for advertising,
+        analytics, and fraud prevention, according to Google's own terms and privacy
+        practices. The app also uses Firebase Remote Config to check whether an app
+        update is required, which uses an installation identifier.
       </p>
       <p>
-        The app may show banner, native, interstitial, and rewarded ads. Rewarded
-        ads may temporarily unlock selected in-app behavior, such as hiding a selected
-        ad placement or unlocking premium settings for a limited time while paid
-        pricing is not live.
+        The app may show banner, native, interstitial, and rewarded ads to people
+        without Pro. Rewarded ads may give a temporary benefit, such as extra free
+        imports.
       </p>
     </section>
 
     <section>
       <h2>Purchases</h2>
       <p>
-        Paid pricing and permanent ad removal are planned but are not live in the
-        current release. If Google Play Billing is enabled in a future version,
-        payment information will be processed by Google Play, and Encrypted Gallery
-        may receive purchase status information from Google Play so eligible features
-        can be unlocked.
+        Encrypted Gallery offers Pro subscriptions and a one-time lifetime purchase
+        through Google Play. Payment information is handled by Google Play, and we never
+        receive it. When you buy Pro, the app sends the purchase token and product details
+        to our verification service, which checks them with Google Play so Pro can be
+        unlocked. The service is used only for that check and does not store your
+        purchase details or any vault content.
+      </p>
+    </section>
+
+    <section>
+      <h2>Problem reports</h2>
+      <p>
+        If you choose to report a problem, the app prepares a report that you can read
+        first. It contains the app version, your phone's maker and model, Android
+        version, free storage, crash details, and a short list of app events. It contains
+        no file names, vault contents, notes, PINs, passwords, or recovery codes. It goes
+        from your own email app, and only if you send it. We use reports only to fix
+        problems and help you, and keep them only as long as that takes.
       </p>
     </section>
 
     <section>
       <h2>Data sharing</h2>
       <p>
-        Encrypted Gallery does not sell personal data. Your vault files, local vault
-        metadata, PIN or password verification data, settings, and intruder alert
-        photos stay on your device unless you choose to export, restore, delete, or
-        otherwise share them outside the app. Google Mobile Ads, Google's User
-        Messaging Platform, Google Play in-app review, and Google Play app update
-        services may process data according to Google's policies.
+        Encrypted Gallery does not sell personal data. Your vault files, notes, local
+        vault metadata, PIN, password or pattern verification data, recovery code,
+        settings, and intruder alert photos stay on your device unless you choose to
+        export, restore, back up, delete, or otherwise share them outside the app. Google
+        Mobile Ads, Google's User Messaging Platform, Firebase, Google Play Billing,
+        Google Play in-app review, and Google Play app update services may process data
+        according to Google's policies.
       </p>
     </section>
 
@@ -109,7 +141,8 @@
         Vault content and settings remain on your device until you delete them,
         restore them out of the vault, use a wipe feature, clear the app's data, or
         uninstall the app. If you uninstall the app or clear app data, locally stored
-        vault data and settings may be deleted from your device.
+        vault data and settings may be deleted from your device. Backups stay where you
+        saved them until you delete them.
       </p>
     </section>
 
@@ -117,9 +150,9 @@
       <h2>Your choices</h2>
       <p>
         You can choose which files to import into the vault. You can delete vault
-        items, restore items, disable optional features, revoke Android permissions
-        in system settings, manage ad personalization through Google and Android
-        settings, and uninstall the app to remove local app data from your device.
+        items, restore items, disable optional features, revoke Android permissions and
+        All files access in system settings, manage ad personalization through Google and
+        Android settings, and uninstall the app to remove local app data from your device.
       </p>
     </section>
 
