@@ -72,11 +72,34 @@
         <li>Microphone access to record audio into the vault when you choose to record.</li>
         <li>Notifications and background activity so a backup or restore you started can finish if you leave the app, and show its progress.</li>
         <li>Biometric authentication through Android system services when you choose biometric unlock.</li>
-        <li>Network access and network state access to load ads and consent or privacy-choice forms, verify purchases, and check whether an app update is required.</li>
+        <li>Network access and network state access to load ads and consent or privacy-choice forms, verify purchases, check whether an app update is required, and check with Google Play that the app and your phone are genuine.</li>
       </ul>
       <p>
         Android biometric authentication is handled by the Android system. Encrypted
         Gallery does not receive or store your fingerprint, face, or biometric template.
+      </p>
+    </section>
+
+    <section>
+      <h2>Security checks</h2>
+      <p>
+        To protect your vault, Encrypted Gallery checks the phone it runs on. Each time
+        the vault opens, the app looks for signs that the phone is rooted, that a tool is
+        changing how apps run, that a debugger is attached, or that the app itself has
+        been changed. It also notes where the app was installed from, whether USB
+        debugging is on, and which apps on the phone are allowed to read the screen.
+        These checks run on your device, their results are not sent to us, and you can
+        see them in Settings › Security check.
+      </p>
+      <p>
+        Every few weeks and after app updates, the app also asks Google Play to confirm
+        that this copy of the app and your phone are genuine (Google Play Integrity).
+        Google Play prepares a signed answer about the app, its Google Play licence and
+        the phone. The app sends that answer, with a random number, to our checking
+        service, which asks Google to read it and sends a one-word result back to the
+        app. Our service keeps a short log of each result and its reason, without your
+        name, account, device identifiers or anything from your vault. Google handles
+        the data it uses for this check under Google Play's terms.
       </p>
     </section>
 
@@ -130,7 +153,8 @@
         settings, and intruder alert photos stay on your device unless you choose to
         export, restore, back up, delete, or otherwise share them outside the app. Google
         Mobile Ads, Google's User Messaging Platform, Firebase, Google Play Billing,
-        Google Play in-app review, and Google Play app update services may process data
+        Google Play Integrity, Google Play in-app review, and Google Play app update
+        services may process data
         according to Google's policies.
       </p>
     </section>
