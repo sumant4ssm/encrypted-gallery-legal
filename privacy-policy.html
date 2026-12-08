@@ -72,7 +72,7 @@
         <li>Microphone access to record audio into the vault when you choose to record.</li>
         <li>Notifications and background activity so a backup or restore you started can finish if you leave the app, and show its progress.</li>
         <li>Biometric authentication through Android system services when you choose biometric unlock.</li>
-        <li>Network access and network state access to load ads and consent or privacy-choice forms, verify purchases, check whether an app update is required, and check with Google Play that the app and your phone are genuine.</li>
+        <li>Network access and network state access to load ads and consent or privacy-choice forms, verify purchases, check whether an app update is required, check with Google Play that the app and your phone are genuine, send usage statistics and crash reports, and show our other apps in Settings.</li>
       </ul>
       <p>
         Android biometric authentication is handled by the Android system. Encrypted
@@ -88,8 +88,10 @@
         changing how apps run, that a debugger is attached, or that the app itself has
         been changed. It also notes where the app was installed from, whether USB
         debugging is on, and which apps on the phone are allowed to read the screen.
-        These checks run on your device, their results are not sent to us, and you can
-        see them in Settings › Security check.
+        These checks run on your device, and you can see their results in Settings ›
+        Security check. When a check keeps the vault shut, the app counts the reason as a
+        single word, such as "root", in its usage statistics (see Usage statistics and
+        crash reports); the other results are not sent to us.
       </p>
       <p>
         Every few weeks and after app updates, the app also asks Google Play to confirm
@@ -104,6 +106,60 @@
     </section>
 
     <section>
+      <h2>Usage statistics and crash reports</h2>
+      <p>
+        Encrypted Gallery uses two Google services, Google Analytics for Firebase and
+        Firebase Crashlytics, to learn which features are used and to find and fix
+        crashes.
+      </p>
+      <p>
+        <strong>Usage statistics</strong> record what happens in the app as fixed
+        labels: for example, that the vault was unlocked with a PIN, that a photo was
+        added from the gallery picker, which screen or settings page was opened, which
+        option a setting was changed to, or that the Pro page was opened. They also
+        include your plan (Free or which Pro plan), your unlock type, whether fingerprint
+        unlock is on, the app's theme and language, and the number of items in your vault
+        as a range, such as "21 to 100". Google adds the app version; your phone's maker,
+        model, Android version, screen size and language; your approximate location
+        (country, region and city, worked out from your internet address); when you first
+        opened the app, how often and how long you use it; app updates and uninstalls;
+        and Google Play purchases. Usage statistics are tied to a random ID created for
+        the app on your phone, not to your name, your Google account, your advertising ID
+        or your Android ID.
+      </p>
+      <p>
+        <strong>Crash reports</strong> are sent when the app closes unexpectedly or an
+        action such as an import or a backup fails. They contain the part of the app's
+        code that was running, the type of error, your phone's model, Android version,
+        free memory and storage, whether the phone appears to be rooted, the app version,
+        the screen that was open, your plan and unlock type, and the usage statistics just
+        before the problem, tied to a random crash-report ID. Error messages are removed
+        before a report leaves your phone.
+      </p>
+      <p>
+        <strong>Never sent:</strong> your photos, videos, audio recordings, files or
+        notes; their names, folder names or anything you type; your PIN, password,
+        pattern or recovery code; intruder photos; or your backups. Nothing sent names
+        your fake vault or says what is in it.
+      </p>
+      <p>
+        <strong>Your choice in Europe.</strong> In the European Economic Area, the United
+        Kingdom and Switzerland, the app asks for your consent when you first open it.
+        Usage statistics are stored with the app's random ID only if you agree; if you
+        don't, Google receives only limited signals without any identifier, which it uses
+        to estimate totals. You can change your answer at any time in Settings › About
+        &amp; security › Privacy choices. Elsewhere, usage statistics are collected as
+        part of using the app. Crash reports don't depend on this choice, because they
+        keep the app working, and they contain nothing from your vault.
+      </p>
+      <p>
+        Google keeps usage statistics tied to the app's random ID for 14 months after you
+        last use the app (detailed event records for 2 months), and crash reports with
+        their IDs for 90 days. Google processes this data under its own privacy policy.
+      </p>
+    </section>
+
+    <section>
       <h2>Ads, consent, and third-party services</h2>
       <p>
         Encrypted Gallery includes Google Mobile Ads and Google's User Messaging
@@ -111,8 +167,11 @@
         identifiers, app interactions such as app launches and ad taps, diagnostics,
         and approximate location derived from your IP address, for advertising,
         analytics, and fraud prevention, according to Google's own terms and privacy
-        practices. The app also uses Firebase Remote Config to check whether an app
-        update is required, which uses an installation identifier.
+        practices. The app also uses Firebase Remote Config, which uses an installation
+        identifier, to check whether an app update is required and to fill Settings ›
+        More apps with our other apps. Their icons, and any banner image we add there,
+        are downloaded from the addresses in that list (Google Play's image servers for
+        the icons).
       </p>
       <p>
         The app may show banner, native, interstitial, and rewarded ads to people
@@ -152,7 +211,8 @@
         vault metadata, PIN, password or pattern verification data, recovery code,
         settings, and intruder alert photos stay on your device unless you choose to
         export, restore, back up, delete, or otherwise share them outside the app. Google
-        Mobile Ads, Google's User Messaging Platform, Firebase, Google Play Billing,
+        Mobile Ads, Google's User Messaging Platform, Firebase (Remote Config, Analytics
+        and Crashlytics), Google Play Billing,
         Google Play Integrity, Google Play in-app review, and Google Play app update
         services may process data
         according to Google's policies.
@@ -177,6 +237,9 @@
         items, restore items, disable optional features, revoke Android permissions and
         All files access in system settings, manage ad personalization through Google and
         Android settings, and uninstall the app to remove local app data from your device.
+        In the European Economic Area, the United Kingdom and Switzerland, you can change
+        your consent for ads and usage statistics in Settings › About &amp; security ›
+        Privacy choices.
       </p>
     </section>
 
